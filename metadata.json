@@ -1,0 +1,8 @@
+{
+  "name": "DOMNER — Your Journey, Your Cambodia",
+  "description": "Discover Cambodia with DOMNER. Explore Siem Reap, Kampot, Koh Rong, and Phnom Penh, craft custom itineraries, and find curated local experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
